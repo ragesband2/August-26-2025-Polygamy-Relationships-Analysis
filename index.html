@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationship Analysis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #121212;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .text-section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .clickable-word {
+            cursor: pointer;
+            position: relative;
+            display: inline-block;
+            transition: all 0.3s ease;
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin: 5px;
+            font-weight: bold;
+        }
+
+        .clickable-word:hover {
+            transform: scale(1.05);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .image-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            height: 200px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .image-container:hover {
+            transform: scale(1.02);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 2s ease-in-out;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                filter: hue-rotate(0deg) saturate(1) brightness(1);
+                box-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+            }
+            to {
+                filter: hue-rotate(360deg) saturate(1.5) brightness(1.2);
+                box-shadow: 0 0 25px rgba(78, 205, 196, 0.8), 0 0 50px rgba(78, 205, 196, 0.5);
+            }
+        }
+
+        .image-label {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        .positive {
+            color: #4ecdc4;
+        }
+
+        .negative {
+            color: #ff6b6b;
+        }
+
+        .neutral {
+            color: #feca57;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+            
+            .image-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Polygamy Relationships Analysis</h1>
+            <p>Click on words to hear AI voices | Hover over images for visual effects</p>
+        </div>
+
+        <div class="content">
+            <div class="text-section">
+                <h2>Relationship Dynamics</h2>
+                <p>
+                    This conversation reveals a complex love situation between you and Regine. There appear to be issues surrounding 
+                    <span class="clickable-word" data-speech="polygamy">polygamy</span>, multiple ex-partners, and hesitation to make the first move. The nicknames you've exchanged describe a relationship full of jealousy, mistakes, and potential infidelity.
+                </p>
+                
+                <p>
+                    It began with calls mentioning "<span class="clickable-word" data-speech="ten years of heartbreak">10 years of heartbreak</span>" and "<span class="clickable-word" data-speech="ten exes">10 exes</span>" while calling Regine needing to practice polygamy. There are hints about "<span class="clickable-word" data-speech="third party">third parties</span>" and accusations that "<span class="clickable-word" data-speech="it's their fault">it's their fault</span>" because "<span class="clickable-word" data-speech="they didn't make the first move">they didn't make the first move</span>."
+                </p>
+                
+                <p>
+                    Eventually, it seems you called her "<span class="clickable-word" data-speech="President Polygamy">President Polygamy</span>" and she responded with "<span class="clickable-word" data-speech="okay sge sge">OK SGE SGE!!!</span>", but there are still hints about ownership with phrases like "<span class="clickable-word" data-speech="this is mine">this is mine</span>" and "<span class="clickable-word" data-speech="that's mine too">that's mine too</span>", showing unresolved issues.
+                </p>
+            </div>
+
+            <div class="text-section">
+                <h2>Visual Analysis</h2>
+                <div class="image-grid">
+                    <div class="image-container" data-speech="green flags successful people">
+                        <img src="https://picsum.photos/seed/greenflags/400/300.jpg" alt="Green Flags">
+                        <div class="image-label positive">✅ Green Flags - Successful People</div>
+                    </div>
+                    
+                    <div class="image-container" data-speech="concubinage versus adultery">
+                        <img src="https://picsum.photos/seed/concubinage/400/300.jpg" alt="Concubinage vs Adultery">
+                        <div class="image-label neutral">⚖️ Concubinage vs Adultery</div>
+                    </div>
+                    
+                    <div class="image-container" data-speech="move on from wrong people">
+                        <img src="https://picsum.photos/seed/moveon/400/300.jpg" alt="Move On">
+                        <div class="image-label negative">❌ Move On - Wrong People</div>
+                    </div>
+                    
+                    <div class="image-container" data-speech="ex monogamy ex bigamy">
+                        <img src="https://picsum.photos/seed/exrelationships/400/300.jpg" alt="Ex Relationships">
+                        <div class="image-label neutral">🔄 Ex Monogamy & Ex Bigamy</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Interactive analysis of complex relationship dynamics involving polygamy and past experiences.</p>
+        </div>
+    </div>
+
+    <script>
+        // Speech Synthesis Setup
+        const synth = window.speechSynthesis;
+
+        // Words to speech mapping
+        const speechMap = {
+            "polygamy": "Polygamy refers to the practice of having multiple spouses simultaneously.",
+            "ten years of heartbreak": "Ten years of heartbreak indicates a long period of emotional pain and disappointment.",
+            "ten exes": "Having ten ex-partners suggests a history of multiple failed relationships.",
+            "third party": "A third party typically refers to someone involved in a relationship they shouldn't be.",
+            "it's their fault": "Blaming others is often a sign of avoiding personal responsibility.",
+            "they didn't make the first move": "Hesitation to initiate action can create power imbalances in relationships.",
+            "President Polygamy": "This nickname suggests a playful or critical reference to someone embracing polygamous ideals.",
+            "okay sge sge": "This phrase appears to be a casual affirmation or agreement.",
+            "this is mine": "Claims of ownership can indicate possessiveness in relationships.",
+            "that's mine too": "Extending claims of ownership further emphasizes controlling tendencies.",
+            "green flags successful people": "Green flags represent positive traits in successful individuals.",
+            "concubinage versus adultery": "These terms refer to different forms of non-monogamous relationships with distinct cultural and legal implications.",
+            "move on from wrong people": "Moving on from unhealthy relationships is crucial for personal growth.",
+            "ex monogamy ex bigamy": "References to past relationship styles highlight evolutionary patterns in how people approach partnerships."
+        };
+
+        // Add click event listeners to all clickable words
+        document.querySelectorAll('.clickable-word').forEach(word => {
+            word.addEventListener('click', () => {
+                const speechText = speechMap[word.textContent.toLowerCase()] || 
+                                  `You clicked on ${word.textContent}. This represents an aspect of polygamous relationships.`;
+                
+                // Create speech utterance
+                const utterance = new SpeechSynthesisUtterance(speechText);
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 0.8;
+                
+                // Speak the text
+                synth.speak(utterance);
+            });
+        });
+
+        // Add click event listeners to image containers
+        document.querySelectorAll('.image-container').forEach(container => {
+            container.addEventListener('click', () => {
+                const speechText = speechMap[container.dataset.speech] || 
+                                  `You selected the image about ${container.dataset.speech.replace(/-/g, ' ')}.`;
+                
+                // Create speech utterance
+                const utterance = new SpeechSynthesisUtterance(speechText);
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 0.8;
+                
+                // Speak the text
+                synth.speak(utterance);
+            });
+        });
+
+        // Initialize speech synthesis when page loads
+        window.addEventListener('load', () => {
+            if ('speechSynthesis' in window) {
+                console.log('Speech synthesis supported');
+            } else {
+                alert('Your browser doesn\'t support speech synthesis. Please try a modern browser.');
+            }
+        });
+    </script>
+</body>
+</html>
